@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "build": "displayduck-compile-pack --pack-dir .",
+    "development": "displayduck-compile-pack --pack-dir . --watch"
+  },
+  "devDependencies": {
+    "@displayduck/base": "^0.3.0",
+    "@displayduck/compiler": "^0.3.0",
+    "@tauri-apps/api": "^2.11.1"
+  },
+  "main": "./dist/cpu.js"
+}

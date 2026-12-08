@@ -1,0 +1,68 @@
+{
+  "icon": "img/icon.png",
+  "name": "Simple Metrics",
+  "description": "Display CPU, memory, and GPU usage.",
+  "assets": ["img"],
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "category": "metric",
+      "id": "cpu",
+      "icon": "img/icon-cpu.png",
+      "name": "CPU",
+      "description": "Display live CPU usage.",
+      "platform": "all",
+      "minWidth": 100,
+      "minHeight": 100,
+      "config": {
+        "showValue": {
+          "label": "Show value",
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "metricType": {
+          "label": "Metric type",
+          "type": "select",
+          "options": ["cpu", "memory", "gpu"],
+          "defaultValue": "cpu",
+          "hidden": true
+        },
+        "interval": {
+          "label": "Update interval (milliseconds)",
+          "type": "number",
+          "defaultValue": 1000
+        }
+      }
+    },
+    {
+      "category": "metric",
+      "id": "memory",
+      "icon": "img/icon-memory.png",
+      "name": "Memory",
+      "description": "Display live memory usage.",
+      "platform": "all",
+      "minWidth": 100,
+      "minHeight": 100,
+      "config": {
+        "showValue": { "label": "Show value", "type": "boolean", "defaultValue": true },
+        "metricType": { "label": "Metric type", "type": "select", "options": ["cpu", "memory", "gpu"], "defaultValue": "memory", "hidden": true },
+        "interval": { "label": "Update interval (milliseconds)", "type": "number", "defaultValue": 1000 }
+      }
+    },
+    {
+      "category": "metric",
+      "id": "gpu",
+      "icon": "img/icon-gpu.png",
+      "name": "GPU",
+      "description": "Display live GPU usage.",
+      "platform": "all",
+      "minWidth": 100,
+      "minHeight": 100,
+      "config": {
+        "showValue": { "label": "Show value", "type": "boolean", "defaultValue": true },
+        "metricType": { "label": "Metric type", "type": "select", "options": ["cpu", "memory", "gpu"], "defaultValue": "gpu", "hidden": true },
+        "interval": { "label": "Update interval (milliseconds)", "type": "number", "defaultValue": 1000 }
+      }
+    }
+  ]
+}
